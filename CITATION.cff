@@ -8,7 +8,7 @@ authors:
   - family-names: Gaur
     given-names: Pragyaan
     email: pragyaangaur12@gmail.com
-repository-code: "https://github.com/pragyaangaur/Magnus-Turning-Invariants"
+repository-code: "https://github.com/pragyaangaur/magnus-turning-invariants"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.21979028
